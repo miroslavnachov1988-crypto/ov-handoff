@@ -1,0 +1,23 @@
+test_bad_roster (test_ov_handoff.CheckerTest.test_bad_roster) ... ok
+test_blocked (test_ov_handoff.CheckerTest.test_blocked) ... ok
+test_cli (test_ov_handoff.CheckerTest.test_cli) ... ok
+test_complete (test_ov_handoff.CheckerTest.test_complete) ... ok
+test_duplicate_json_key (test_ov_handoff.CheckerTest.test_duplicate_json_key) ... ok
+test_id_collision (test_ov_handoff.CheckerTest.test_id_collision) ... ok
+test_missing (test_ov_handoff.CheckerTest.test_missing) ... ok
+test_mixed_mode (test_ov_handoff.CheckerTest.test_mixed_mode) ... ok
+test_newline_mismatch (test_ov_handoff.CheckerTest.test_newline_mismatch) ... ok
+test_no_reviews (test_ov_handoff.CheckerTest.test_no_reviews) ... ok
+test_object (test_ov_handoff.CheckerTest.test_object) ... ok
+test_observed_only_advisory (test_ov_handoff.CheckerTest.test_observed_only_advisory) ... ok
+test_repeat (test_ov_handoff.CheckerTest.test_repeat) ... ok
+test_reviewer_conflict (test_ov_handoff.CheckerTest.test_reviewer_conflict) ... ok
+test_unknown_reviewer (test_ov_handoff.CheckerTest.test_unknown_reviewer) ... ok
+test_wrong_bytes (test_ov_handoff.CheckerTest.test_wrong_bytes) ... ok
+test_wrong_scope (test_ov_handoff.CheckerTest.test_wrong_scope) ... ok
+test_wrong_version (test_ov_handoff.CheckerTest.test_wrong_version) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.189s
+
+OK

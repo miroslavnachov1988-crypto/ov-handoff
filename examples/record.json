@@ -1,0 +1,46 @@
+{
+  "schema": "ov-handoff/1",
+  "task": "demo",
+  "version": "v1",
+  "scope": "read-only review",
+  "mode": "synthetic",
+  "artifact": {
+    "bytes": 38,
+    "sha256": "09833ee75104314b80270ef7bc4b3cca123d8eb444329fb62c14292be94f13d0"
+  },
+  "reviewers": [
+    "reviewer-a",
+    "reviewer-b"
+  ],
+  "next_step": "review exact bytes",
+  "reviews": [
+    {
+      "id": "reviewer-a-001",
+      "reviewer": "reviewer-a",
+      "task": "demo",
+      "version": "v1",
+      "scope": "read-only review",
+      "mode": "synthetic",
+      "artifact": {
+        "bytes": 38,
+        "sha256": "09833ee75104314b80270ef7bc4b3cca123d8eb444329fb62c14292be94f13d0"
+      },
+      "decision": "confirm",
+      "reason": "synthetic example; not a real reviewer"
+    },
+    {
+      "id": "reviewer-b-001",
+      "reviewer": "reviewer-b",
+      "task": "demo",
+      "version": "v1",
+      "scope": "read-only review",
+      "mode": "synthetic",
+      "artifact": {
+        "bytes": 38,
+        "sha256": "09833ee75104314b80270ef7bc4b3cca123d8eb444329fb62c14292be94f13d0"
+      },
+      "decision": "confirm",
+      "reason": "synthetic example; not a real reviewer"
+    }
+  ]
+}
