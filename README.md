@@ -71,3 +71,30 @@ No usage, adoption, or production reliability claims are made.
 **Български:** Независим инструмент за проверка на предаването на задачи между
 хора и ИИ. Сверява действителни байтове, версия, обхват и записаните проверки;
 не дава права за изпълнение. Примерите са синтетични.
+
+## Current development direction — 2026-12-26
+
+The project explores continuity when work moves between humans, AI assistants
+and different environments. OV Handoff is deliberately provider-neutral:
+it validates the *record of a handoff*, not the assistant's identity or
+an external operation. Memory and execution permissions are separate concerns.
+
+Practical use cases for the current tool:
+
+- A reviewer receives a local artifact and checks its exact bytes against a
+  frozen task/version/scope before recording a decision.
+- A successor resumes from the recorded next step instead of repeating an
+  already reviewed artifact.
+- A synthetic example exercises conflicting or missing evidence without
+  providing credentials, network access, or real-world execution rights.
+
+For reproducible bug reports, provide a minimal **synthetic** input, the command,
+expected and actual status, Python version, and whether the artifact was missing
+or mismatched. Do not include real conversations, access tokens, private URLs,
+or identifying information. Contributions should include a focused regression
+test. A proposed enhancement is a verifiable handoff checkpoint with explicit
+owner, remaining scope and separately recorded delivery/acknowledgement; that
+is a roadmap item, not implemented functionality or a claim of deployed security.
+
+The repository is MIT-licensed. There is no paid service dependency and no
+requirement to connect a particular AI provider in order to run the checker.
